@@ -1,0 +1,6 @@
+{
+  "name": "FC Bình Minh Manager",
+  "description": "Ứng dụng quản lý lịch tập, điểm danh hằng ngày, nộp quỹ, đóng phạt tự động, chia đội thông minh và báo cáo tài chính minh bạch cho FC Bình Minh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
